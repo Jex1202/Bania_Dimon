@@ -1,4 +1,6 @@
 {
-  "PlayerTags": [],
+  "PlayerTags": [
+    "Player"
+  ],
   "version": "6000.5.6f1"
 }

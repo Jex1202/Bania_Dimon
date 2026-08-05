@@ -1,7 +1,8 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using Unity.Netcode;
 
-public class MouseLook : MonoBehaviour
+public class MouseLook : NetworkBehaviour
 {
     public float mouseSensitivity = 100f;
     public Transform playerBody;
@@ -9,11 +10,14 @@ public class MouseLook : MonoBehaviour
 
     void Start()
     {
+        if (!IsOwner) return;
         Cursor.lockState = CursorLockMode.Locked;
     }
 
     void Update()
     {
+        if (!IsOwner) return;
+
         Vector2 mouseInput = Mouse.current != null ? Mouse.current.delta.ReadValue() : Vector2.zero;
         float mouseX = mouseInput.x * mouseSensitivity * Time.deltaTime;
         float mouseY = mouseInput.y * mouseSensitivity * Time.deltaTime;

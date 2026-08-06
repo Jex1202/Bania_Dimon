@@ -1,4 +1,10 @@
 ﻿<Solution>
+  <Project Path="com.rlabrecque.steamworks.net.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="com.rlabrecque.steamworks.net.editor.csproj" />
+  <Project Path="ChatChannelSample.csproj" />
+  <Project Path="TextChatSample.csproj" />
+  <Project Path="TextChatSample.Editor.csproj" />
+  <Project Path="ChatChannelSample.Editor.csproj" />
   <Project Path="Bootstrap.csproj" />
 </Solution>

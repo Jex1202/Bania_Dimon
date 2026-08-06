@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "unity-mcp-gateway": {
+      "command": "C:\\UNITY\\HD_Hobits\\Library\\PackageCache\\com.unity.ai.assistant@284c75a8d208\\RelayApp~\\relay_win.exe",
+      "args": [
+        "--mcp",
+        "--log-dir",
+        "C:\\UNITY\\HD_Hobits\\Logs"
+      ],
+      "env": {
+        "UNITY_ACP_SESSION_TOKEN": "630d45c496b58df4caa5f551d9a28c5d2607822aee626fc1ac0e90a380af02fe",
+        "UNITY_INSTANCE_ID": "33368"
+      }
+    }
+  }
+}

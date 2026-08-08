@@ -263,7 +263,7 @@ Transform:
   m_GameObject: {fileID: 7149675981762982214}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 474.09186, y: 2.12, z: 385.97318}
+  m_LocalPosition: {x: 469.8, y: 2.12, z: 385.97318}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -391,7 +391,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterMovement
   ShowTopMostFoldoutHeaderGroup: 1
-  moveSpeed: 5
+  moveSpeed: 8
   gravity: -9.81
   jumpHeight: 1.5
   playerCamera: {fileID: 8562640743232328085}
